@@ -1,0 +1,26 @@
+{
+  "maxHealth": [
+    { "name": "Sturdy", "bonus": 0.10, "chance": 0.5 },
+    { "name": "Hardy", "bonus": 0.20, "chance": 0.25 },
+    { "name": "Stalwart", "bonus": 0.35, "chance": 0.15 },
+    { "name": "Ironhide", "bonus": 0.50, "chance": 0.07 },
+    { "name": "Unbreakable", "bonus": 0.75, "chance": 0.025 },
+    { "name": "Titan's Vigor", "bonus": 1.00, "chance": 0.005 }
+  ],
+  "defense": [
+    { "name": "Padded", "bonus": 0.10, "chance": 0.5 },
+    { "name": "Reinforced", "bonus": 0.20, "chance": 0.25 },
+    { "name": "Bulwark", "bonus": 0.35, "chance": 0.15 },
+    { "name": "Fortress", "bonus": 0.50, "chance": 0.07 },
+    { "name": "Aegis", "bonus": 0.75, "chance": 0.025 },
+    { "name": "Impenetrable", "bonus": 1.00, "chance": 0.005 }
+  ],
+  "dodgeChance": [
+    { "name": "Light Step", "bonus": 0.03, "chance": 0.5 },
+    { "name": "Nimble", "bonus": 0.06, "chance": 0.25 },
+    { "name": "Evasive", "bonus": 0.10, "chance": 0.15 },
+    { "name": "Shadowstep", "bonus": 0.15, "chance": 0.07 },
+    { "name": "Phantom", "bonus": 0.20, "chance": 0.025 },
+    { "name": "Untouchable", "bonus": 0.30, "chance": 0.005 }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "attackSpeed": [
+    { "name": "Quick Hands", "bonus": 0.10, "chance": 0.5 },
+    { "name": "Rapid Strikes", "bonus": 0.15, "chance": 0.25 },
+    { "name": "Swift Blows", "bonus": 0.20, "chance": 0.15 },
+    { "name": "Frenzy", "bonus": 0.30, "chance": 0.10 },
+    { "name": "Berserker's Fury", "bonus": 0.50, "chance": 0.05 },
+    { "name": "Bloodlust", "bonus": 0.75, "chance": 0.03 },
+    { "name": "Savage Assault", "bonus": 1.00, "chance": 0.02 },
+    { "name": "Rampage", "bonus": 1.50, "chance": 0.01 },
+    { "name": "Fury of the Wild", "bonus": 2.00, "chance": 0.005 },
+    { "name": "Unstoppable Force", "bonus": 3.00, "chance": 0.001 }
+  ],
+  "attackDamage": [
+    { "name": "Sharpened Edge", "bonus": 0.15, "chance": 0.5 },
+    { "name": "Deadly Precision", "bonus": 0.30, "chance": 0.25 },
+    { "name": "Lethal Strike", "bonus": 0.50, "chance": 0.15 },
+    { "name": "Fatal Blow", "bonus": 0.75, "chance": 0.10 },
+    { "name": "Assassin's Mark", "bonus": 1.00, "chance": 0.05 },
+    { "name": "Shadow's Edge", "bonus": 1.50, "chance": 0.03 },
+    { "name": "Nightfall", "bonus": 2.00, "chance": 0.02 },
+    { "name": "Death's Whisper", "bonus": 3.00, "chance": 0.01 },
+    { "name": "Reaper's Touch", "bonus": 4.00, "chance": 0.005 },
+    { "name": "Soul Piercer", "bonus": 5.00, "chance": 0.001 }
+  ],
+  "criticalChance": [
+    { "name": "Keen Eye", "bonus": 0.05, "chance": 0.5 },
+    { "name": "Deadly Precision", "bonus": 0.10, "chance": 0.25 },
+    { "name": "Lethal Strike", "bonus": 0.15, "chance": 0.15 },
+    { "name": "Fatal Blow", "bonus": 0.20, "chance": 0.10 },
+    { "name": "Assassin's Mark", "bonus": 0.30, "chance": 0.05 },
+    { "name": "Shadow's Edge", "bonus": 0.40, "chance": 0.03 },
+    { "name": "Nightfall", "bonus": 0.50, "chance": 0.02 },
+    { "name": "Death's Whisper", "bonus": 0.75, "chance": 0.01 },
+    { "name": "Reaper's Touch", "bonus": 1.00, "chance": 0.005 },
+    { "name": "Soul Piercer", "bonus": 1.50, "chance": 0.001 }
+  ],
+  "criticalDamage": [
+    { "name": "Cruel Strike", "bonus": 0.25, "chance": 0.5 },
+    { "name": "Vicious Wound", "bonus": 0.50, "chance": 0.25 },
+    { "name": "Savage Blow", "bonus": 0.75, "chance": 0.15 },
+    { "name": "Ruthless Assault", "bonus": 1.00, "chance": 0.10 },
+    { "name": "Merciless Strike", "bonus": 1.50, "chance": 0.05 },
+    { "name": "Bloodthirsty", "bonus": 2.00, "chance": 0.03 },
+    { "name": "Executioner's Edge", "bonus": 2.50, "chance": 0.02 },
+    { "name": "Deathbringer", "bonus": 3.00, "chance": 0.01 },
+    { "name": "Soul Reaper", "bonus": 4.00, "chance": 0.005 },
+    { "name": "Doomsday", "bonus": 5.00, "chance": 0.001 }
+  ]
+}
